@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metacube Parking System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Metacube Parking</h1>
+            <p>Employee Parking Management System</p>
+        </header>
+
+        <!-- Employee Summary -->
+        <div id="empSummary" class="summary hidden"></div>
+
+        <!-- Employee Registration -->
+        <section id="empCard" class="card">
+            <h2>Employee Registration</h2>
+            <p class="subtitle">Enter your personal information</p>
+            <label id="empLabel">Enter your name</label>
+            <div id="empFieldContainer">
+                <input type="text" id="empInput" placeholder="Enter your full name">
+            </div>
+            <div id="empError" class="error"></div>
+            <p class="hint" id="empHint">Press Enter to continue</p>
+        </section>
+
+        <!-- Vehicle Summary -->
+        <div id="vehSummary" class="summary hidden"></div>
+
+        <!-- Vehicle Registration -->
+        <section id="vehCard" class="card hidden">
+            <h2>Vehicle Registration</h2>
+            <p class="subtitle">Enter your vehicle information</p>
+            <label id="vehLabel">Enter vehicle name</label>
+            <div id="vehFieldContainer">
+                <input type="text" id="vehInput" placeholder="e.g. Honda City">
+            </div>
+            <div id="vehError" class="error"></div>
+            <p class="hint" id="vehHint">Press Enter to continue</p>
+        </section>
+
+        <!-- Parking Pass -->
+        <section id="passCard" class="card hidden">
+            <h2>Parking Pass</h2>
+            <p class="subtitle">Choose your parking subscription</p>
+            <div class="currency-row">
+                <label>Currency</label>
+                <select id="currencySelect">
+                    <option value="INR">INR (₹)</option>
+                    <option value="USD">USD ($)</option>
+                </select>
+            </div>
+            <div class="plan-grid" id="planGrid"></div>
+            <div id="passError" class="error"></div>
+            <button id="getPassBtn">Generate Parking Pass</button>
+            <div id="finalReceipt" class="receipt hidden"></div>
+        </section>
+
+        <footer>© 2026 Metacube Parking System</footer>
+    </div>
+</body>
+</html>
